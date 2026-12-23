@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/carlmjohnson/requests"
+	"github.com/gophertools/requests/v2"
 	cliBase "github.com/kahnwong/cli-base"
 )
 

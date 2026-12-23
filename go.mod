@@ -3,8 +3,8 @@ module github.com/kahnwong/waka
 go 1.27.5
 
 require (
-	github.com/carlmjohnson/requests v0.26.3
 	github.com/fatih/color v1.19.0
+	github.com/gophertools/requests/v2 v2.26.0
 	github.com/kahnwong/cli-base v0.0.0-20260630163537-c7bc0284984a
 	github.com/rs/zerolog v1.35.1
 	github.com/samber/slog-zerolog/v2 v2.9.2
