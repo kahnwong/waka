@@ -1,0 +1,23 @@
+go.mod
+  s_aec0aebe92d319::t_2e6cc1770a1e10 7
+internal/wakatime/wakatime.go
+  s_aec0aebe92d319::t_e2aa15934498d8 14
+go.sum
+  s_aec0aebe92d319::t_ed56ea736912f1 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d32dcb1db597aa5c6da3de9ad20a9e430324c72a",
+  "prompts": {},
+  "sessions": {
+    "s_aec0aebe92d319": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2c02e-7475-7642-821c-41f18ce4dff6",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Karn Wong <karn@karnwong.me>"
+    }
+  }
+}
