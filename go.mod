@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/fatih/color v1.19.0
 	github.com/gophertools/requests/v2 v2.26.0
-	github.com/kahnwong/cli-base v0.0.0-20260630163537-c7bc0284984a
+	github.com/kahnwong/cli-base v0.0.0-20261229050720-0eac461569fc
 	github.com/rs/zerolog v1.36.0
 	github.com/samber/slog-zerolog/v2 v2.9.2
 	github.com/spf13/cobra v1.10.2
